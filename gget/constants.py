@@ -8,7 +8,7 @@ import uuid
 DEFAULT_REQUESTS_TIMEOUT = (10, 60)
 
 # Ensembl REST API server for gget seq and info
-ENSEMBL_REST_API = "http://rest.ensembl.org/"
+ENSEMBL_REST_API = "https://rest.ensembl.org/"
 ENSEMBL_FTP_URL = "http://ftp.ensembl.org/pub/"
 ENSEMBL_FTP_URL_GRCH37 = "http://ftp.ensembl.org/pub/grch37/"
 # Non-vertebrate server
